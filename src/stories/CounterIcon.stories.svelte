@@ -8,7 +8,7 @@
 		title: 'Example/CounterIcon',
 		component: CounterIcon,
 		globals: {
-			backgrounds: { value: 'dark'}
+			backgrounds: { value: 'dark' }
 		},
 		tags: ['autodocs'],
 		argTypes: {
