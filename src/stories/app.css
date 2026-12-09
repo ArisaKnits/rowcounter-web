@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
-@plugin "daisyui";
+@plugin 'daisyui';
 
 :root {
 	--color-black: #000000;
@@ -12,10 +12,10 @@
 	--color-magenta: #a50779;
 	--color-sky: #8ed8f1;
 
-    @property --counter-color {
-        /* syntax: 'black | blush | dandelion | darkblue | darkteal | magenta | sky'; */
-        syntax: '<color>';
-        inherits: true;
-        initial-value: var(--color-magenta, #a50779);
-    }
+	@property --counter-color {
+		/* syntax: 'black | blush | dandelion | darkblue | darkteal | magenta | sky'; */
+		syntax: '<color>';
+		inherits: true;
+		initial-value: var(--color-magenta, #a50779);
+	}
 }
